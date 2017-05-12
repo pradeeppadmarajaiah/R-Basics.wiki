@@ -40,3 +40,7 @@ print(high_rating)
 
 boolean_rating <- rating==5
 print(boolean_rating)
+
+**Source Code**
+
+https://github.com/pradeeppadmarajaiah/R-Basics/blob/master/Vector.R
