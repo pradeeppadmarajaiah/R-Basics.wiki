@@ -1,0 +1,9 @@
+#**Factor: Works on the predefinded list. After applying factor, output of unique values in the vector**
+
+factor_value <- factor(c("India","US","Germany","US","Germany","US","India","Germany"));
+
+print(factor_value);
+
+print(factor_value);
+
+print(is.factor(factor_value))
