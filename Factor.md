@@ -18,3 +18,9 @@ print(summary_factor);
 isFactor <- is.factor(factor_value)
 
 print(isFactor)
+
+
+
+**Source code**
+
+https://github.com/pradeeppadmarajaiah/R-Basics/blob/master/Factors.R
