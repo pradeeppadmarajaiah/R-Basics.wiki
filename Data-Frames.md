@@ -57,3 +57,9 @@ print(head(pouplar_city))
 ##**Print bottom elements**
 
 print(tail(pouplar_city))
+
+
+
+**Source code**
+
+https://github.com/pradeeppadmarajaiah/R-Basics/blob/master/data_frames.R
